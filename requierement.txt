@@ -1,0 +1,21 @@
+definition_version: 2
+entities:
+  Custom Smoothie ORDER:
+    type: streamlit
+    meta:
+      use_mixins:
+        - streamlit_shared
+    identifier:
+      name: DI58PVNS_AG2LKBI
+      database: SMOOTHIES
+      schema: PUBLIC
+mixins:
+  streamlit_shared:
+    artifacts:
+      - pyproject.toml
+      - streamlit_app_smoothie.py
+      - .streamlit/config.toml
+    title: Custom Smoothie Order From
+    query_warehouse: COMPUTE_WH
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    main_file: streamlit_app_smoothie.py
